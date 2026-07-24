@@ -1,0 +1,1 @@
+﻿{"timestamp":"2026-07-23T22:15:42.1871974","status":500,"error":"Internal Server Error","message":"Handler dispatch failed: java.lang.NoSuchMethodError: 'void org.springframework.web.method.ControllerAdviceBean.<init>(java.lang.Object)'","path":"/v3/api-docs"}

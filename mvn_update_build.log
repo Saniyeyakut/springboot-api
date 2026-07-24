@@ -1,0 +1,50 @@
+﻿[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------------------< com.saniyeyakut:springboot-api >-------------------
+[INFO] Building springboot-api 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.4.1:clean (default-clean) @ springboot-api ---
+[INFO] Deleting C:\Users\SAN�YE\IdeaProjects\springboot-api\target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ springboot-api ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ springboot-api ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 9 source files with javac [debug parameters release 21] to target\classes
+.\mvnw : WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+At line:1 char:293
++ ... jects\springboot-api" ; .\mvnw clean package -DskipTests 2>&1 | Out-F ...
++                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (WARNING: A term...has been called:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by lombok.permit.Permit
+WARNING: Please consider reporting this to the maintainers of class lombok.permit.Permit
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ springboot-api ---
+[INFO] skip non existing resourceDirectory C:\Users\SAN�YE\IdeaProjects\springboot-api\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ springboot-api ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 1 source file with javac [debug parameters release 21] to target\test-classes
+[INFO] 
+[INFO] --- surefire:3.5.6:test (default-test) @ springboot-api ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- jar:3.4.2:jar (default-jar) @ springboot-api ---
+[INFO] Building jar: C:\Users\SAN�YE\IdeaProjects\springboot-api\target\springboot-api-0.0.1-SNAPSHOT.jar
+[INFO] 
+[INFO] --- spring-boot:3.5.16:repackage (repackage) @ springboot-api ---
+[INFO] Replacing main artifact C:\Users\SAN�YE\IdeaProjects\springboot-api\target\springboot-api-0.0.1-SNAPSHOT.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to C:\Users\SAN�YE\IdeaProjects\springboot-api\target\springboot-api-0.0.1-SNAPSHOT.jar.original
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  4.023 s
+[INFO] Finished at: 2026-07-23T22:06:09+03:00
+[INFO] ------------------------------------------------------------------------
